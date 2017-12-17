@@ -1,0 +1,7 @@
+Non-trivial projects often consist of multiple application layers. Such layers may be more or less mutually dependent. As layers call each other, exceptional and erroneous states appear. In Java world, these are represented by [Throwable](https://docs.oracle.com/javase/7/docs/api/java/lang/Throwable.html) interface. There are two basic subtypes of Throwables, unchecked [Errors](https://docs.oracle.com/javase/7/docs/api/java/lang/Error.html) and checked [Exceptions](https://docs.oracle.com/javase/7/docs/api/java/lang/Exception.html). 
+
+FortEE makes sure any Throwable will not get past methods guarded by it's interceptors, unless explicitly specified. With FortEE, erroneous states are
+* Safely catched and handled in a separate channel with a unified logic
+* Converted into an empty Optional.
+
+FortEE does not only prevent unchecked exceptions (subclasses of Error) from interrupting other layers of an application, it works with silently thrown checked exceptions. By default, it is required for every checked exception thrown to be declared in "throws" block of a method, forcing callers to handle the potential exceptional state or pass the exception on. However, there is a way in Java to silently fire checked exceptions, evading javac's compile-time checks. One of the popular ways to do it is to use [ExceptionUtils](https://commons.apache.org/proper/commons-lang/apidocs/org/apache/commons/lang3/exception/ExceptionUtils.html#rethrow-java.lang.Throwable-) from the Apache Commons Lang 3 library.
