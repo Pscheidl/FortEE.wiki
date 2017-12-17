@@ -4,4 +4,7 @@ FortEE makes sure any Throwable will not get past methods guarded by it's interc
 * Safely catched and handled in a separate channel with a unified logic
 * Converted into an empty Optional.
 
+## Checked and unchecked exceptions
 FortEE does not only prevent unchecked exceptions (subclasses of Error) from interrupting other layers of an application, it works with silently thrown checked exceptions. By default, it is required for every checked exception thrown to be declared in "throws" block of a method, forcing callers to handle the potential exceptional state or pass the exception on. However, there is a way in Java to silently fire checked exceptions, evading javac's compile-time checks. One of the popular ways to do it is to use [ExceptionUtils](https://commons.apache.org/proper/commons-lang/apidocs/org/apache/commons/lang3/exception/ExceptionUtils.html#rethrow-java.lang.Throwable-) from the Apache Commons Lang 3 library.
+
+For this reason, FortEE counts with any instance of any subclass of Throwable and does not limit itself to unchecked exceptions.
