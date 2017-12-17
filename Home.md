@@ -1,3 +1,3 @@
-# FortEE 
+# Content
 
-* Getting started
+1. [Getting started](https://github.com/Pscheidl/FortEE/wiki/Getting-started)
