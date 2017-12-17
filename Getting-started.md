@@ -7,7 +7,7 @@ To start using FortEE, two steps are required.
 
 ## Adding FortEE dependency
 
-FortEE is released and published in Maven central repository.
+FortEE is released and published into [Maven central repository](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.github.pscheidl%22%20AND%20a%3A%22fortee%22).
 
 ### Maven
 ```xml
