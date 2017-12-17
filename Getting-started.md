@@ -22,6 +22,8 @@ FortEE is released and published in Maven central repository.
 compile 'com.github.pscheidl:fortee:1.1.0'
 ```
 
+## Using FortEE annotations
+
 ### Failsafe
 
 Basic fault tolerance mechanism leveraging `java.util.Optional<T>`. The underlying method either did return a value or did not.
