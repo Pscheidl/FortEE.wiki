@@ -4,6 +4,7 @@ FortEE makes sure any Throwable will not get past methods guarded by it's interc
 * Safely catched and handled in a separate channel with a unified logic
 * Converted into an empty Optional.
 
+FortEE provides a startup-time safety of annotated methods having the right Optional return type.
 
 ## Checked and unchecked exceptions
 Non-trivial projects often consist of multiple application layers. Such layers may be more or less mutually dependent. As layers call each other, exceptional and erroneous states appear. In Java world, these are represented by [Throwable](https://docs.oracle.com/javase/7/docs/api/java/lang/Throwable.html) interface. There are two basic subtypes of Throwables, unchecked [Errors](https://docs.oracle.com/javase/7/docs/api/java/lang/Error.html) and checked [Exceptions](https://docs.oracle.com/javase/7/docs/api/java/lang/Exception.html). 
